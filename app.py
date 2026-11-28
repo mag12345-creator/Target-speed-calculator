@@ -14,4 +14,4 @@ if st.button("Calculate"):
     fuel_burned_at_ten=(time_a+gap)*15.2167
     st.success(f"Aircraft B fly at {target:.1f} knots to maintain {spacing} NM for sequencing")
     st.success(f"Aircraft A arrive to waypoint in {time_a:.1f} minutes, aircraft B arrive to waypoint in {time_a+gap:.1f} minutes")
-    st.success(f"Aircraft B saved {fuel_burned_at_ten-fuel_burned_b} gallons (Estimated based on 737 performance)")
+    st.success(f"Aircraft B saved {fuel_burned_at_ten-fuel_burned_b:.1f} gallons (Estimated based on 737 performance)")
