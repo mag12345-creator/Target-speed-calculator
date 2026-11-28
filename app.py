@@ -11,4 +11,4 @@ if st.button("Calculate"):
     gap = (spacing / speed_a) * 60
     target = dist_b / ((time_a + gap) / 60)
     st.success(f"Aircraft B fly at {target:.1f} knots to maintain {spacing} NM for sequencing")
-    st.success(f"Aircraft A arrive to waypoint in {time_a}, air raft B arrive to waypoint in {time_a-gap}")
+    st.success(f"Aircraft A arrive to waypoint in {time_a:.1f}, aircraft B arrive to waypoint in {time_a-gap:.1f} minutes")
