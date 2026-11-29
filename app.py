@@ -12,7 +12,7 @@ if st.button("Calculate"):
     gap = (spacing / speed_a) * 60
     target = dist_b / ((time_a + gap) / 60)
     fuel_burned_b=(time_a+gap)*13.1667
-    fuel_burned_vector=((dist_b-dist_a)/320)/60*5*15.2167
+    fuel_burned_vector=((dist_b-dist_a)/320)/60*5*27.0028
     estimated_trip_burn=total_trip_length*4.5
     st.success(f"Aircraft B fly at {target:.1f} knots to maintain {spacing} NM for sequencing")
     st.success(f"Aircraft A arrive to waypoint in {time_a:.1f} minutes, aircraft B arrive to waypoint in {time_a+gap:.1f} minutes")
