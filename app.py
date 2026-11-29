@@ -2,7 +2,7 @@ import streamlit as st
 
 st.title("AREO Spacing Calculator")
 speed_a = st.number_input("Aircraft A Speed (Knots)")
-dist_a = st.number_input("Aircraft A Distance From Waypoing (NM)")
+dist_a = st.number_input("Aircraft A Distance From Waypoint (NM)")
 dist_b = st.number_input("Aircraft B Distance From Waypoint (NM)")
 spacing = st.number_input("Spacing Needed (NM)")
 total_trip_length = st.number_input("Total Trip Length (NM)")
