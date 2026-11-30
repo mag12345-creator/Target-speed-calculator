@@ -7,6 +7,8 @@ dist_a = st.number_input("Aircraft A Distance From Waypoint (NM)")
 dist_b = st.number_input("Aircraft B Distance From Waypoint (NM)")
 spacing = st.number_input("Spacing Needed (NM)")
 total_trip_length = st.number_input("Total Trip Length (NM)")
+if dist_a > dist_b:
+    print("Aircraft A must be closest to waypoint")
 
 if st.button("Calculate"):
     time_a = (dist_a / speed_a) * 60
