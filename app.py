@@ -6,7 +6,7 @@ data=response.json()
 tail=st.text_input("Aircraft Callsign")
 for pilot in data["pilots"]:
     if pilot["callsign"]==tail:
-        st.title(pilot["aircraft"])
+        st.title(pilot["flight_plan"]["aircraft"])
 st.write("checked VATSIM")
 st.subheader("Aircraft A must be closer to waypoint than aircraft B")
 speed_a = st.number_input("Aircraft A Speed (Knots)")
