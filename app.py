@@ -1,10 +1,3 @@
-import requests
-url = "https://data.vatsim.net/v3/vatsim-data.json"
-response=requests.get(url)
-tail="G-STBE"
-if ["callsign"]==tail:
-    print("yes")
-    
     import streamlit as st
 
 st.title("AREO Spacing Calculator")
@@ -16,6 +9,14 @@ spacing = st.number_input("Spacing Needed (NM)")
 total_trip_length = st.number_input("Total Trip Length (NM)")
 if dist_a > dist_b:
     print("Aircraft A must be closest to waypoint")
+    
+    import requests
+url = "https://data.vatsim.net/v3/vatsim-data.json"
+response=requests.get(url)
+tail="G-STBE"
+if ["callsign"]==tail:
+    print("yes")
+    
 
 if st.button("Calculate"):
     time_a = (dist_a / speed_a) * 60
