@@ -6,8 +6,9 @@ data=response.json()
 tail=st.text_input("Aircraft Callsign")
 for pilot in data["pilots"]:
     if pilot["callsign"]==tail:
-        st.title(f"Arrival ICAO: {pilot["flight_plan"]["arrival"]}; Route: {pilot["flight_plan"]}")
+        st.write(f"Info: {pilot["flight_plan"]}")
 st.write("checked VATSIM")
+st.title("AREO Speed Calculator")
 st.subheader("Aircraft A must be closer to waypoint than aircraft B")
 speed_a = st.number_input("Aircraft A Speed (Knots)")
 dist_a = st.number_input("Aircraft A Distance From Waypoint (NM)")
