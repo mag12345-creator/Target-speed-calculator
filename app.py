@@ -12,7 +12,6 @@ for pilot in data["pilots"]:
 
 map_data = pd.DataFrame([
     {"lat": pilot["latitude"], "lon": pilot["longitude"]},
-    {"lat": 35.8575, "lon": 14.4775}, # LMML - Malta
 ])
 
 st.map(map_data)
