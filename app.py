@@ -2,7 +2,7 @@ import requests
 url = "https://data.vatsim.net/v3/vatsim-data.json"
 response=requests.get(url)
 tail="G-STBE"
-if pilots["callsign"]==tail:
+if ["callsign"]==tail:
     print("yes")
     
     import streamlit as st
