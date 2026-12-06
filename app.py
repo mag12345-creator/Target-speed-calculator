@@ -7,7 +7,8 @@ tail=st.text_input("Aircraft Callsign")
 
 for pilot in data["pilots"]:
     if pilot["callsign"]==tail:
-        import pandas as pd
+        st.write(f"Info: {pilot["flight_plan"]}")
+    import pandas as pd
 
 map_data = pd.DataFrame([
     {"lat": pilot["latitude"], "lon": pilot["longitude"]},
@@ -15,7 +16,6 @@ map_data = pd.DataFrame([
 ])
 
 st.map(map_data)
-        st.write(f"Info: {pilot["flight_plan"]}")
 st.title("AREO Speed Calculator")
 st.subheader("Aircraft A must be closer to waypoint than aircraft B")
 speed_a = st.number_input("Aircraft A Speed (Knots)")
