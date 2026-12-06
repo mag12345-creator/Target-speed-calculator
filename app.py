@@ -4,6 +4,14 @@ url = "https://data.vatsim.net/v3/vatsim-data.json"
 response= requests.get(url)
 data=response.json()
 tail=st.text_input("Aircraft Callsign")
+import pandas as pd
+
+map_data = pd.DataFrame([
+    {"lat": pilot["latitude"], "lon": pilot["longitude"]},
+    {"lat": 35.8575, "lon": 14.4775}, # LMML - Malta
+])
+
+st.map(map_data)
 for pilot in data["pilots"]:
     if pilot["callsign"]==tail:
         st.write(f"Info: {pilot["flight_plan"]}")
