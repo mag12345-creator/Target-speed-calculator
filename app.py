@@ -4,8 +4,8 @@ url = "https://data.vatsim.net/v3/vatsim-data.json"
 response= requests.get(url)
 data=response.json()
 tail="G-STBE"
-    for pilot in data["pilots"]:
-        if pilot["callsign"]==tail:
+for pilot in data["pilots"]:
+    if pilot["callsign"]==tail:
     st.title("yes")
 st.subheader("Aircraft A must be closer to waypoint than aircraft B")
 speed_a = st.number_input("Aircraft A Speed (Knots)")
