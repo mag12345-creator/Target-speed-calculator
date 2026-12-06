@@ -1,4 +1,11 @@
-import streamlit as st
+import requests
+url = "https://data.vatsim.net/v3/vatsim-data.json"
+response=requests.get(url)
+tail="G-STBE"
+if pilots["callsign"]==tail:
+    print("yes")
+    
+    import streamlit as st
 
 st.title("AREO Spacing Calculator")
 st.subheader("Aircraft A must be closer to waypoint than aircraft B")
