@@ -11,7 +11,7 @@ for pilot in data["pilots"]:
     import pandas as pd
 
 map_data = pd.DataFrame([
-    {"lat": pilot["latitude"], "lon": pilot["longitude"]},
+    {"lon": pilot["longitude"], "lat": pilot["latitude"]},
 ])
 
 st.map(map_data)
