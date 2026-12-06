@@ -1,5 +1,4 @@
-    import streamlit as st
-
+import streamlit as st
 st.title("AREO Spacing Calculator")
 st.subheader("Aircraft A must be closer to waypoint than aircraft B")
 speed_a = st.number_input("Aircraft A Speed (Knots)")
