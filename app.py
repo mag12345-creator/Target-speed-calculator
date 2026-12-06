@@ -14,7 +14,7 @@ url = "https://data.vatsim.net/v3/vatsim-data.json"
 response= requests.get(url)
 tail="G-STBE"
 if ["callsign"]==tail:
-    print("yes")
+    st.subheader("yes")
     
 
 if st.button("Calculate"):
