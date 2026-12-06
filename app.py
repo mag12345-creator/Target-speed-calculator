@@ -4,7 +4,10 @@ url = "https://data.vatsim.net/v3/vatsim-data.json"
 response= requests.get(url)
 data=response.json()
 tail=st.text_input("Aircraft Callsign")
-import pandas as pd
+
+for pilot in data["pilots"]:
+    if pilot["callsign"]==tail:
+        import pandas as pd
 
 map_data = pd.DataFrame([
     {"lat": pilot["latitude"], "lon": pilot["longitude"]},
@@ -12,8 +15,6 @@ map_data = pd.DataFrame([
 ])
 
 st.map(map_data)
-for pilot in data["pilots"]:
-    if pilot["callsign"]==tail:
         st.write(f"Info: {pilot["flight_plan"]}")
 st.title("AREO Speed Calculator")
 st.subheader("Aircraft A must be closer to waypoint than aircraft B")
