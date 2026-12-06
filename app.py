@@ -7,6 +7,7 @@ tail="SE-RSD"
 for pilot in data["pilots"]:
     if pilot["callsign"]==tail:
         st.title("yes")
+st.write("checked VATSIM")
 st.subheader("Aircraft A must be closer to waypoint than aircraft B")
 speed_a = st.number_input("Aircraft A Speed (Knots)")
 dist_a = st.number_input("Aircraft A Distance From Waypoint (NM)")
