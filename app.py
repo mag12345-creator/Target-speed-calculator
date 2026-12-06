@@ -11,7 +11,7 @@ if dist_a > dist_b:
     
     import requests
 url = "https://data.vatsim.net/v3/vatsim-data.json"
-response=request.get(url)
+response= requests.get(url)
 tail="G-STBE"
 if ["callsign"]==tail:
     print("yes")
