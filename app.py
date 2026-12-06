@@ -1,4 +1,5 @@
 import streamlit as st
+import requests
 st.title("AREO Spacing Calculator")
 st.subheader("Aircraft A must be closer to waypoint than aircraft B")
 speed_a = st.number_input("Aircraft A Speed (Knots)")
@@ -9,7 +10,6 @@ total_trip_length = st.number_input("Total Trip Length (NM)")
 if dist_a > dist_b:
     print("Aircraft A must be closest to waypoint")
     
-    import requests
 url = "https://data.vatsim.net/v3/vatsim-data.json"
 response= requests.get(url)
 tail="G-STBE"
