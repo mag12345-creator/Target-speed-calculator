@@ -7,6 +7,23 @@ tail=st.text_input("Aircraft Callsign")
 for pilot in data["pilots"]:
     if pilot["callsign"]==tail:
         st.write(f"Info: {pilot["flight_plan"]}")
+        # Get current position + arrival airport
+lat1 = pilot["latitude"]
+lon1 = pilot["longitude"]
+arrival = pilot["flight_plan"]["arrival"]
+
+# LMML coords - Malta Airport
+# We will make this automatic for ANY airport next
+if arrival == "LMML":
+    lat2 = 35.8575
+    lon2 = 14.4775
+    # Haversine - distance on a ball
+    R = 3440.065 # earth radius in nm
+    dlat = math.radians(lat2 - lat1)
+    dlon = math.radians(lon2 - lon1)
+    a = math.sin(dlat/2)**2 + math.cos(math.radians(lat1)) * math.cos(math.radians(lat2)) * math.sin(dlon/2)**2
+    dist = 2 * R * math.asin(math.sqrt(a))
+    st.write(f"Distance left to {arrival}: {dist:.0f} nm")
 st.write("checked VATSIM")
 st.title("AREO Speed Calculator")
 st.subheader("Aircraft A must be closer to waypoint than aircraft B")
