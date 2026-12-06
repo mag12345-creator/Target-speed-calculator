@@ -3,7 +3,7 @@ import requests
 url = "https://data.vatsim.net/v3/vatsim-data.json"
 response= requests.get(url)
 data=response.json()
-tail="G-STBE"
+tail="SE-RSD"
 for pilot in data["pilots"]:
     if pilot["callsign"]==tail:
         st.title("yes")
