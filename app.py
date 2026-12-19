@@ -13,13 +13,13 @@ if dist_a > dist_b:
     
 if st.button("Calculate"):
     time_a = (dist_a / speed_a) * 60
-    gap = (vector_slot_actual*spacing / speed_a) * 60
-    target = dist_b / ((time_a + gap) / 60)
-    fuel_burned_b=(time_a+gap)*13.1667
     vector_slot =dist_b/spacing
     vector_slot_actual=round(vector_slot)
     slot_accuracy=abs(vector_slot_actual*spacing-dist_b)
     vectoring_needed=slot_accuracy*5
+    gap = (vector_slot_actual*spacing / speed_a) * 60
+    target = dist_b / ((time_a + gap) / 60)
+    fuel_burned_b=(time_a+gap)*13.1667
     fuel_burned_vector=vectoring_needed*15
     estimated_trip_burn=total_trip_length/395*13.1667*60
     st.success(f"Aircraft B fly at {target:.1f} knots to maintain {spacing} NM for sequencing")
