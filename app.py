@@ -15,12 +15,12 @@ if st.button("Calculate"):
     time_a = (dist_a / speed_a) * 60
     vector_slot =(dist_b-dist_a)/spacing
     vector_slot_actual=round(vector_slot)
-    slot_accuracy=abs(dist_b-vector_slot_actual*spacing)
+    slot_accuracy=abs(dist_b-dist_-vector_slot_actual*spacing)
     vectoring_needed=slot_accuracy*5
     gap = (vector_slot_actual*spacing / speed_a) * 60
     target = dist_b / ((time_a + gap) / 60)
     fuel_burned_b=(time_a+gap)*13.1667
-    fuel_burned_vector=vectoring_needed*15
+    fuel_burned_vector=vectoring_needed*13.1667
     estimated_trip_burn=total_trip_length/395*13.1667*60
     st.success(f"Aircraft B fly at {target:.1f} knots to maintain {spacing} NM for sequencing; {vector_slot_actual} slots behind aircraft A")
     st.success(f"Aircraft A arrive to waypoint in {time_a:.1f} minutes, aircraft B arrive to waypoint in {time_a+gap:.1f} minutes")
