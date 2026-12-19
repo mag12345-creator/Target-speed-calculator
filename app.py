@@ -22,8 +22,8 @@ if st.button("Calculate"):
     gap = (vector_slot_actual*spacing / speed_a) * 60
     target = dist_b / ((time_a + gap) / 60)
     while True:
-    if target > 530:
-        vector_slot_actual=vector_slot_actual+1
+        if target > 530:
+            vector_slot_actual=vector_slot_actual+1
     fuel_burned_b=(time_a+gap)*13.1667
     fuel_burned_vector=vectoring_needed*13.1667
     estimated_trip_burn=total_trip_length/395*13.1667*60
