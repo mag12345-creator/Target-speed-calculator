@@ -2,7 +2,6 @@ import streamlit as st
 
 st.title("AREO Speed Calculator")
 st.subheader("Aircraft A must be closer to waypoint than aircraft B")
-vappr=st.number_input("VAPPR in knots of all aircraft")
 speed_a = st.number_input("Aircraft A Speed (Knots)")
 dist_a = st.number_input("Aircraft A Distance From Waypoint (NM)")
 dist_b = st.number_input("Aircraft B Distance From Waypoint (NM)")
@@ -16,7 +15,7 @@ if st.button("Calculate"):
     gap = (spacing / speed_a) * 60
     target = dist_b / ((time_a + gap) / 60)
     fuel_burned_b=(time_a+gap)*13.1667
-    fuel_burned_vector=(dist_b-dist_a)/(spacing)/5*15
+    fuel_burned_vector=(dist_b-dist_a)/(spacing)/15*5
     estimated_trip_burn=total_trip_length/395*13.1667*60
     st.success(f"Aircraft B fly at {target:.1f} knots to maintain {spacing} NM for sequencing")
     st.success(f"Aircraft A arrive to waypoint in {time_a:.1f} minutes, aircraft B arrive to waypoint in {time_a+gap:.1f} minutes")
