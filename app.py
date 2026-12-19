@@ -13,7 +13,7 @@ if dist_a > dist_b:
     
 if st.button("Calculate"):
     time_a = (dist_a / speed_a) * 60
-    gap = (spacing / speed_a) * 60
+    gap = (vector_slot_actual*spacing / speed_a) * 60
     target = dist_b / ((time_a + gap) / 60)
     fuel_burned_b=(time_a+gap)*13.1667
     vector_slot =dist_b/spacing
