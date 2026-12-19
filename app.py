@@ -13,11 +13,11 @@ if dist_a > dist_b:
     
 if st.button("Calculate"):
         while true:
-    time_a = (dist_a / speed_a) * 60
-    vector_slot =(dist_b-dist_a)/spacing
-    vector_slot_actual=round(vector_slot)
-    if vector_slot_actual==0:
-        vector_slot_actual=1
+            time_a = (dist_a / speed_a) * 60
+            vector_slot =(dist_b-dist_a)/spacing
+            vector_slot_actual=round(vector_slot)
+            if vector_slot_actual==0:
+                vector_slot_actual=1
     slot_accuracy=abs((dist_b-dist_a/(vector_slot_actual*spacing))-dist_b)
     vectoring_needed=slot_accuracy*5
     gap = (vector_slot_actual*spacing / speed_a) * 60
