@@ -19,7 +19,7 @@ if st.button("Calculate"):
         vector_slot_actual=1
     slot_accuracy=abs((dist_b-dist_a/(vector_slot_actual*spacing))-dist_b)
     vectoring_needed=slot_accuracy*5
-        while True:
+    while True:
         gap = (vector_slot_actual*spacing / speed_a) * 60
         target = dist_b / ((time_a + gap) / 60)
         if target > 530:
