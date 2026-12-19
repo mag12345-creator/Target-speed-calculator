@@ -1,4 +1,5 @@
 import streamlit as st
+import math
 
 st.title("AREO Speed Calculator")
 st.subheader("Aircraft A must be closer to waypoint than aircraft B")
@@ -15,8 +16,9 @@ if st.button("Calculate"):
     gap = (spacing / speed_a) * 60
     target = dist_b / ((time_a + gap) / 60)
     fuel_burned_b=(time_a+gap)*13.1667
-    vector_slot =dist_b/spacing:.0f
-    slot_accuracy=|vector_slot*spacing-dist_b|
+    vector_slot =dist_b/spacing
+    vector_slot_actual=round(vector_slot)
+    slot_accuracy=|vector_slot_actual*spacing-dist_b|
     vectoring_needed=slot_accuracy*5
     fuel_burned_vector=vectoring_needed*15
     estimated_trip_burn=total_trip_length/395*13.1667*60
