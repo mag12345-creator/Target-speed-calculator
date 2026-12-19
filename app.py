@@ -18,7 +18,7 @@ if st.button("Calculate"):
     fuel_burned_b=(time_a+gap)*13.1667
     vector_slot =dist_b/spacing
     vector_slot_actual=round(vector_slot)
-    slot_accuracy=|vector_slot_actual*spacing-dist_b|
+    slot_accuracy=abs(vector_slot_actual*spacing-dist_b)
     vectoring_needed=slot_accuracy*5
     fuel_burned_vector=vectoring_needed*15
     estimated_trip_burn=total_trip_length/395*13.1667*60
