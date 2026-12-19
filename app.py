@@ -12,6 +12,7 @@ if dist_a > dist_b:
     print("Aircraft A must be closest to waypoint")
     
 if st.button("Calculate"):
+    while true:
     time_a = (dist_a / speed_a) * 60
     vector_slot =(dist_b-dist_a)/spacing
     vector_slot_actual=round(vector_slot)
