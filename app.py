@@ -38,7 +38,7 @@ if st.button("Calculate"):
     fuel_burned_b=(time_a+gap)*13.1667
     fuel_burned_vector=vectoring_needed*13.1667
     estimated_trip_burn=total_trip_length/395*13.1667*60
-    required_fpm_b=altitude_b-targ_alt/(time_a+gap)
+    required_fpm_b=(altitude_b-targ_alt)/(time_a+gap)
     st.success(f"Aircraft B fly at {target:.0f} knots to maintain {spacing} NM for sequencing; {vector_slot_actual} slots behind aircraft A")
     st.success(f"Aircraft A arrive to waypoint in {time_a:.1f} minutes, aircraft B arrive to waypoint in {time_a+gap:.1f} minutes")
     st.success(f"Aircraft B saved {fuel_burned_vector:.1f} gallons (Estimated based on B737 performance)")
