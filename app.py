@@ -15,7 +15,7 @@ if dist_a > dist_b:
     print("Aircraft A must be closest to waypoint")
     
 if st.button("Calculate"):
-    dist_a_hyp=(dist_a**2)+((altitude_a-targ_alt)**2)
+    dist_a_hyp=(dist_a**2)+((altitude_a/6076-targ_alt/6076)**2)
     dist_a_act=math.sqrt(dist_a_hyp)
     time_a = ( dist_a_act/ speed_a) * 60
     vector_slot =(dist_b-dist_a)/spacing
@@ -27,7 +27,7 @@ if st.button("Calculate"):
     vectoring_needed=slot_accuracy*5
     while True:
         gap = (vector_slot_actual*spacing / speed_a) * 60
-        dist_b_hyp=dist_b**2+((altitude_b-targ_alt)**2)
+        dist_b_hyp=(dist_b/6076)**2+((altitude_b/6076-targ_alt)**2)
         dist_b_act=math.sqrt(dist_b_hyp)
         target = dist_b_act / ((time_a + gap) / 60)
         if target > 453:
