@@ -4,15 +4,20 @@ import math
 st.title("AREO Speed Calculator")
 st.subheader("Aircraft A must be closer to waypoint than aircraft B")
 speed_a = st.number_input("Aircraft A Speed (Knots)")
+targ_alt=st.number_input("Target Altitude At Waypoint")
 dist_a = st.number_input("Aircraft A Distance From Waypoint (NM)")
+altitude_a=st.number_input("Aircraft A Altitude")
 dist_b = st.number_input("Aircraft B Distance From Waypoint (NM)")
+altitude_b=st.number_input("Aircraft B Altitude")
 spacing = st.number_input("Spacing Needed (NM)")
 total_trip_length = st.number_input("Total Trip Length (NM)")
 if dist_a > dist_b:
     print("Aircraft A must be closest to waypoint")
     
 if st.button("Calculate"):
-    time_a = (dist_a / speed_a) * 60
+    dist_a_hyp=(dist_**2)+((altitude_a-targ_alt)**2)
+    dist_a_act=math.sqrt(dist_a_hyp)
+    time_a = ( dist_a_act/ speed_a) * 60
     vector_slot =(dist_b-dist_a)/spacing
     vector_slot_actual=round(vector_slot)
     if vector_slot_actual==0:
@@ -22,7 +27,9 @@ if st.button("Calculate"):
     vectoring_needed=slot_accuracy*5
     while True:
         gap = (vector_slot_actual*spacing / speed_a) * 60
-        target = dist_b / ((time_a + gap) / 60)
+        dist_b_hyp=dist_b**2+((altitude_b-targ_alt)**2)
+        dist_b_act=math.sqrt(dist_b_hyp)
+        target = dist_b_act / ((time_a + gap) / 60)
         if target > 453:
             vector_slot_actual = vector_slot_actual + 1
             continue
