@@ -12,9 +12,11 @@ altitude_b=st.number_input("Aircraft B Altitude")
 spacing = st.number_input("Spacing Needed (NM)")
 total_trip_length = st.number_input("Total Trip Length (NM)")
 if dist_a > dist_b:
-    print("Aircraft A must be closest to waypoint")
+    st.warning("Aircraft A must be closest to waypoint")
     
 if st.button("Calculate"):
+    if speed_a==0:
+        st.warning("Speed Must Be Greater Than Zero")
     dist_a_hyp=(dist_a**2)+((altitude_a/6076-targ_alt/6076)**2)
     dist_a_act=math.sqrt(dist_a_hyp)
     time_a = ( dist_a_act/ speed_a) * 60
