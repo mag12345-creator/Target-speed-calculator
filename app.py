@@ -2,13 +2,14 @@ import streamlit as st
 import math
 
 st.title("AREO Speed Calculator")
+a_star=
 st.subheader("Aircraft A must be closer to waypoint than aircraft B")
-speed_a = st.number_input("Aircraft A Speed (Knots)")
+speed_a = st.number_input("Aircraft A Cruising Speed (Knots)")
 targ_alt=st.number_input("Target Altitude At Waypoint")
-dist_a = st.number_input("Aircraft A Distance From Waypoint (NM)")
-altitude_a=st.number_input("Aircraft A Altitude")
+dist_a = st.number_input("Aircraft A Distance From STAR (NM)")
+altitude_a=st.number_input("Aircraft A Cruising Altitude")
 dist_b = st.number_input("Aircraft B Distance From Waypoint (NM)")
-altitude_b=st.number_input("Aircraft B Altitude")
+altitude_b=st.number_input("Aircraft B Cruising Altitude")
 spacing = st.number_input("Spacing Needed (NM)")
 total_trip_length = st.number_input("Total Trip Length (NM)")
 if dist_a > dist_b:
