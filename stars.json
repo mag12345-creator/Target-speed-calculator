@@ -1,0 +1,48 @@
+{
+  "KSEA": {
+    "CHINS5": {
+      "first_alt": 16000,
+      "source": "CIFP18 / FAA CHINS5",
+      "fixes": [
+        {"fix": "CHINS", "lat": null, "lon": null, "alt": null, "speed": null, "note": "STAR start"},
+        {"fix": "RADDY", "lat": null, "lon": null, "alt": 12000, "speed": 250, "note": "Landing North: cross 12000 at 250K. Landing South: at or above 16000 at 270K"},
+        {"fix": "HUMPP", "lat": null, "lon": null, "alt": null, "speed": null, "note": "Cross at or below 15000"},
+        {"fix": "AUBRN", "lat": null, "lon": null, "alt": null, "speed": null, "note": "End of STAR - vectors to final"}
+      ]
+    },
+    "GLASR3": {
+      "first_alt": 16000,
+      "source": "CIFP18 / FAA GLASR3",
+      "fixes": [
+        {"fix": "GLASR", "lat": null, "lon": null, "alt": null, "speed": null, "note": "STAR start"},
+        {"fix": "JAKSN", "lat": null, "lon": null, "alt": 12000, "speed": null, "note": "Landing North: cross at or below 16000, maintain 12000. Landing South: cross at 12000"},
+        {"fix": "RADDY", "lat": null, "lon": null, "alt": 12000, "speed": null, "note": "Joins CHINS flow to HUMPP / AUBRN"},
+        {"fix": "HUMPP", "lat": null, "lon": null, "alt": null, "speed": null, "note": ""},
+        {"fix": "AUBRN", "lat": null, "lon": null, "alt": null, "speed": null, "note": "End of STAR"}
+      ]
+    },
+    "HAWKZ8": {
+      "first_alt": 12000,
+      "source": "CIFP18 / FAA HAWKZ8 RNAV",
+      "fixes": [
+        {"fix": "HAWKZ", "lat": null, "lon": null, "alt": 12000, "speed": 270, "note": "STAR start - at or above 12000 at 270K"},
+        {"fix": "LIINE", "lat": null, "lon": null, "alt": null, "speed": null, "note": "Split for 16 vs 34"},
+        {"fix": "PIKEZ", "lat": null, "lon": null, "alt": 12000, "speed": 250, "note": "16L/C/R only - between 12000 and 15000 at 250K"},
+        {"fix": "COFAY", "lat": null, "lon": null, "alt": null, "speed": null, "note": "16L/C/R only"},
+        {"fix": "BREVE", "lat": null, "lon": null, "alt": 10000, "speed": 250, "note": "16L/C/R only - between 10000 and 11000 at 250K"},
+        {"fix": "NETTZ", "lat": null, "lon": null, "alt": 8000, "speed": null, "note": "16L/C/R only - at or above 8000"},
+        {"fix": "KWEST", "lat": null, "lon": null, "alt": 7000, "speed": 210, "note": "16L/C/R only - at or above 7000 at 210K"},
+        {"fix": "VASHN", "lat": null, "lon": null, "alt": 6000, "speed": 210, "note": "16L/C/R - End of STAR - at 6000 at 210K"},
+        {"fix": "FOOTT", "lat": null, "lon": null, "alt": 12000, "speed": 250, "note": "34L/C/R only - between 10000 and 12000 at 250K"},
+        {"fix": "GOALZ", "lat": null, "lon": null, "alt": 9000, "speed": 230, "note": "34L/C/R only - at or above 9000 at 230K"},
+        {"fix": "SONDR", "lat": null, "lon": null, "alt": 6000, "speed": 230, "note": "34L/C/R - End of STAR - at 6000 at 230K"}
+      ]
+    },
+    "JAWBN7": {
+      "first_alt": 16000,
+      "source": "CIFP18 / FAA JAWBN7",
+      "fixes": [
+        {"fix": "JAWBN", "lat": null, "lon": null, "alt": 12000, "speed": null, "note": "STAR start - Landing North: at or below 16000, maintain 12000. Landing South: at 12000"},
+        {"fix": "OLM", "lat": null, "lon": null, "alt": 17000, "speed": null, "note": "OLM - Landing South: cross OLM at or below 17000, cross ARVAD after"},
+        {"fix": "ARVAD", "lat": null, "lon": null, "alt": null, "speed": null, "note": ""},
+        {"fix": "AUBRN", "lat": null, "lon": null, "alt
